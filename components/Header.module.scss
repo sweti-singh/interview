@@ -1,0 +1,16 @@
+@use "../styles/variables" as *;
+@use "sass:color";
+
+.header{
+  color: rgba(109, 109, 109, 1);
+  padding-top: 50px;
+;
+
+  .header_logo{
+    object-fit: contain;
+  }
+  .header_text{
+    text-align: center;
+    padding-top: 10px;
+  }
+}
