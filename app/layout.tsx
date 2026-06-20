@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import ReduxProvider from "@/components/Providers";
 import "@/styles/globals.scss";
 import "./globals.css";
-import Header from "@/components/Header";
-import Courousal from "@/components/Courousal";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -17,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Interview | Next.js + Redux + SASS",
-  description: "Next.js app with Redux Toolkit and SASS setup",
+  title: "Heading Title",
+  description: "Dolor sit amet consectetur adipiscing elit sed do",
 };
 
 export default function RootLayout({
@@ -31,7 +28,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col py-5">
+      <body className="min-h-full flex flex-col">
         {children}
       </body>
     </html>

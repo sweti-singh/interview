@@ -1,0 +1,86 @@
+@use "../styles/variables" as *;
+
+.article {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero {
+  position: relative;
+  width: calc(100% + #{$spacing-lg * 2});
+  margin-left: calc(-1 * #{$spacing-lg});
+  aspect-ratio: 16 / 9;
+  margin-top: $spacing-md;
+
+  @media (max-width: 768px) {
+    width: calc(100% + #{$spacing-md * 2});
+    margin-left: calc(-1 * #{$spacing-md});
+    aspect-ratio: 4 / 3;
+    margin-top: $spacing-sm;
+  }
+
+  @media (min-width: 769px) {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+.heroImage {
+  object-fit: cover;
+}
+
+.content {
+  padding: $spacing-xl $spacing-md;
+
+  @media (min-width: 769px) {
+    padding: $spacing-xl 0;
+  }
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 50px;
+  background: #000;
+  color: #fff;
+  font-size: $font-size-sm;
+  font-weight: 500;
+  margin-bottom: $spacing-lg;
+}
+
+.title {
+  margin: 0 0 $spacing-lg;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: $color-text;
+
+  @media (min-width: 769px) {
+    font-size: 1.75rem;
+  }
+}
+
+.body {
+  p {
+    margin: 0 0 $spacing-md;
+    font-size: $font-size-base;
+    line-height: 1.7;
+    color: $color-text-muted;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.backLink {
+  display: inline-block;
+  margin-top: $spacing-xl;
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+  text-decoration: none;
+
+  &:hover {
+    color: $color-text;
+  }
+}
